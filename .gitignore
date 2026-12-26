@@ -1,0 +1,56 @@
+# Python environments and tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local configuration and credentials
+.env
+.env.*
+*.pem
+*.key
+*.log
+
+# Data, local dependencies and experiment outputs
+data/
+datasets/
+logs/
+results/
+weights/
+checkpoints/
+outputs/
+runs/
+wandb/
+dinov2/
+dinov3/
+facebookresearch_dinov2_main/
+dinov3-main/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.pkl
+*.npy
+*.npz
+*.csv
+*.zip
+*.tar*
+*.jpg
+*.jpeg
+*.png
+*.docx
+*.pptx
+*.pdf
+
+# Figures used by the GitHub README
+!/assets/landmark-supervision.png
+!/assets/framework.png
+!/assets/chongqing-surv.png
+!/assets/benchmark-comparison.png
